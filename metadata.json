@@ -1,0 +1,7 @@
+{
+  "name": "Low Price Super Store - Patna",
+  "description": "Official website for Low Price Super Store, your trusted neighborhood supermarket at Ram Lakhan Mahto Flats, Old Jakkanpur, Patna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
